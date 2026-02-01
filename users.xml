@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="25" class="java.beans.XMLDecoder">
+ <object class="model.UserStorage" id="UserStorage0">
+  <void property="users">
+   <void method="put">
+    <string>Georgi</string>
+    <object class="model.User" id="User0">
+     <void property="password">
+      <string>123</string>
+     </void>
+     <void id="ArrayList0" property="rights">
+      <void index="1">
+       <object class="java.lang.Enum" id="Rights0" method="valueOf">
+        <class>model.Rights</class>
+        <string>CAN_DECRYPT</string>
+       </object>
+      </void>
+     </void>
+     <void property="rights">
+      <object idref="ArrayList0"/>
+     </void>
+     <void property="username">
+      <string>Georgi</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>Daniel</string>
+    <object class="model.User">
+     <void property="password">
+      <string>123</string>
+     </void>
+     <void property="username">
+      <string>Daniel</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>Zahari</string>
+    <object class="model.User" id="User1">
+     <void property="password">
+      <string>123</string>
+     </void>
+     <void id="ArrayList1" property="rights">
+      <void index="0">
+       <object class="java.lang.Enum" method="valueOf">
+        <class>model.Rights</class>
+        <string>CAN_ENCRYPT</string>
+       </object>
+      </void>
+      <void index="1">
+       <object idref="Rights0"/>
+      </void>
+     </void>
+     <void property="rights">
+      <object idref="ArrayList1"/>
+     </void>
+     <void property="username">
+      <string>Zahari</string>
+     </void>
+    </object>
+   </void>
+  </void>
+ </object>
+</java>
